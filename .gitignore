@@ -1,0 +1,5 @@
+# mention the files or directories to ignore in this file
+.env
+python.py
+
+dist/*
